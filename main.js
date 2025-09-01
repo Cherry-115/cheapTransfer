@@ -1,6 +1,10 @@
 const isJapanPoint = name => {
     const regJapaneseplace = /[\p{sc=Hiragana}\p{sc=Han}]/u;
-    return regJapaneseplace.test(name);
+    if (regJapaneseplace.test(name)) {
+        return true
+    } else {
+        
+    }
 }
 
 const searchTransfer = () => {
